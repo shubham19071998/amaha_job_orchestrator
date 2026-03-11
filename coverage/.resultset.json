@@ -1,0 +1,346 @@
+{
+  "RSpec": {
+    "coverage": {
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/models/client.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/models/application_record.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/models/job_execution.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/models/job.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          1,
+          1,
+          null,
+          1,
+          null,
+          1,
+          3,
+          5,
+          null,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          null,
+          1,
+          1,
+          null,
+          null,
+          1,
+          1,
+          null,
+          null,
+          1,
+          1,
+          null,
+          null,
+          1,
+          1,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/services/heartbeat_service.rb": {
+        "lines": [
+          1,
+          1,
+          3,
+          null,
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          null,
+          null,
+          1,
+          3,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/services/retry_service.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          1,
+          null,
+          3,
+          null,
+          3,
+          2,
+          1,
+          null,
+          null,
+          2,
+          null,
+          2,
+          null,
+          2,
+          2,
+          null,
+          null,
+          2,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/sidekiq/executor_job.rb": {
+        "lines": [
+          1,
+          1,
+          1,
+          null,
+          1,
+          2,
+          null,
+          2,
+          null,
+          null,
+          2,
+          2,
+          1,
+          1,
+          null,
+          2,
+          2,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/sidekiq/scheduler_job.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          1,
+          null,
+          1,
+          null,
+          4,
+          4,
+          null,
+          3,
+          null,
+          3,
+          3,
+          null,
+          2,
+          2,
+          null,
+          2,
+          2,
+          2,
+          null,
+          null,
+          2,
+          2,
+          0,
+          0,
+          null,
+          null,
+          2,
+          null,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/sidekiq/stall_detector_job.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          1,
+          1,
+          null,
+          1,
+          null,
+          1,
+          null,
+          1,
+          1,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/controllers/health_controller.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          3,
+          null,
+          1,
+          null,
+          null,
+          null,
+          3,
+          2,
+          null,
+          1,
+          null,
+          null,
+          null,
+          3,
+          null,
+          0,
+          null,
+          null,
+          3,
+          null,
+          3,
+          3,
+          3,
+          null,
+          3,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/controllers/application_controller.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/controllers/jobs_controller.rb": {
+        "lines": [
+          1,
+          1,
+          null,
+          1,
+          5,
+          null,
+          4,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          3,
+          null,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          2,
+          null,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1,
+          null,
+          1,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/services/workload_simulator.rb": {
+        "lines": [
+          1,
+          null,
+          1,
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/sidekiq/fair_scheduler.rb": {
+        "lines": [
+          1,
+          null,
+          1,
+          null,
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1,
+          null,
+          4,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/jobs/application_job.rb": {
+        "lines": [
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/shubham/project_submission/amaha/amaha_job_orchestrator/app/mailers/application_mailer.rb": {
+        "lines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      }
+    },
+    "timestamp": 1773238181
+  }
+}

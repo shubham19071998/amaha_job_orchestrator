@@ -1,0 +1,6 @@
+:queues:
+  - scheduler
+  - [executor_high, 5]
+  - [executor_medium, 3]
+  - [executor_low, 1]
+  - default
